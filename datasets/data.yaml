@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['french_bulldog', 'german_shepherd', 'golden_retriever']
+
+roboflow:
+  workspace: dog-breed-34iwu
+  project: dog-bree
+  version: 30
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/dog-breed-34iwu/dog-bree/dataset/30
